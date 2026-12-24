@@ -276,7 +276,9 @@ const handleTrackOrder = (event: React.FormEvent<HTMLFormElement>) => {
 </header>
 
       {/* Hero Section */}
-     <section className="relative flex min-h-[480px] items-center bg-cover bg-center px-4 py-16 sm:min-h-[540px] sm:px-6 sm:py-20 md:min-h-[650px] md:px-16"  style={{     backgroundImage: "url('/products/shallom-hero.png')",   }} >   {/* Dark overlay */}   <div className="absolute inset-0 bg-black/45"></div>
+     <section className="relative flex min-h-[480px] items-center bg-cover bg-center px-4 py-16 sm:min-h-[540px] sm:px-6 sm:py-20 md:min-h-[650px] md:px-16"  style={{
+  backgroundImage: "url('/products/shallom-hero.webp')",
+}} >   {/* Dark overlay */}   <div className="absolute inset-0 bg-black/45"></div>
 &#x20; <div className="relative z-10 mx-auto w-full max-w-6xl text-white">
 <p className="mb-4 font-semibold uppercase tracking-[0.2em] text-purple-200">
   Welcome to The Shallom Brand
@@ -432,7 +434,7 @@ const handleTrackOrder = (event: React.FormEvent<HTMLFormElement>) => {
 <Link to="/category/pillows" className="group overflow-hidden rounded-2xl border border-[#E6E6FA] bg-white shadow-sm transition duration-500 hover:-translate-y-2 hover:shadow-xl">
   <div className="overflow-hidden">
     <img
-      src="/products/pillow.jpg"
+      src="/products/pillow.webp"
       alt="Beautiful bedroom pillows"
       className="h-48 w-full object-cover transition duration-700 group-hover:scale-110 sm:h-52"
     />
